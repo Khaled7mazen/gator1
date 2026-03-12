@@ -20,11 +20,11 @@ Gator is a command-line tool to manage and fetch RSS feeds, follow/unfollow feed
 git clone https://github.com/your-username/gator.git
 cd gator
 
-Install dependencies:
+2-Install dependencies:
 
 npm install
 
-Create a configuration file config.json in the project root with your database credentials:
+3-Create a configuration file config.json in the project root with your database credentials:
 
 {
   "databaseUrl": "postgres://username:password@localhost:5432/gator",
@@ -35,7 +35,7 @@ Run database migrations:
 
 npm run migrate
 
-Commands
+4- Commands
 
 register <username> – Create a new user.
 
