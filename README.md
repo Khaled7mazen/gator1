@@ -17,7 +17,7 @@ Gator is a command-line tool to manage and fetch RSS feeds, follow/unfollow feed
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/gator.git
+git clone [https://github.com/your-username/gator.git](https://github.com/Khaled7mazen/gator1)
 cd gator
 
 2-Install dependencies:
